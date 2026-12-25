@@ -1,0 +1,38 @@
+{
+  "id": "duck_shuba",
+  "name": "Vịt Shuba",
+  "subtitle": "Shuba Duck • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "shuba",
+    "vịt"
+  ],
+  "description": "Chú vịt trắng đội mũ lưỡi trai ngược nhảy lắc cánh cực vui nhộn.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#93C5FD",
+    "active_text": "#FFFFFF",
+    "active_bg": "#2563EB",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#38BDF8"
+  }
+}

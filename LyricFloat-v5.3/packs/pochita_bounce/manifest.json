@@ -1,0 +1,38 @@
+{
+  "id": "pochita_bounce",
+  "name": "Pochita Cưa",
+  "subtitle": "Chainsaw Doggo • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "pochita",
+    "csm"
+  ],
+  "description": "Chó cam Pochita quay lưỡi cưa bắn tia lửa vàng bật nhảy siêu cưng trên thanh lời.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDBA74",
+    "active_text": "#FFFFFF",
+    "active_bg": "#EA580C",
+    "shadow": "#291506",
+    "card_bg": "#1C1917",
+    "accent": "#FACC15"
+  }
+}

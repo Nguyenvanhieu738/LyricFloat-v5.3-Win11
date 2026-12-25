@@ -1,0 +1,38 @@
+{
+  "id": "chika_dance",
+  "name": "Chika Nhảy",
+  "subtitle": "Anime Dance • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "anime",
+    "chika"
+  ],
+  "description": "Cô nàng tóc hồng nơ đen nháy mắt vung tay nhảy điệu anime cực cuốn.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FBCFE8",
+    "active_text": "#FFFFFF",
+    "active_bg": "#E11D48",
+    "shadow": "#1E1B4B",
+    "card_bg": "#1E1B4B",
+    "accent": "#F472B6"
+  }
+}

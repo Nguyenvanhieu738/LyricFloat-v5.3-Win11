@@ -1,0 +1,38 @@
+{
+  "id": "banana_cat",
+  "name": "Mèo Chuối",
+  "subtitle": "Banana Cat • 28×28 px",
+  "author": "LyricFloat Meme Pack",
+  "tags": [
+    "meme",
+    "mèo chuối",
+    "cute"
+  ],
+  "description": "Happy Happy Banana Cat nhảy tung tăng vẫy tay kèm tim hồng cực đáng yêu.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FEF08A",
+    "active_text": "#1C1917",
+    "active_bg": "#FACC15",
+    "shadow": "#1C1917",
+    "card_bg": "#1C1917",
+    "accent": "#FACC15"
+  }
+}

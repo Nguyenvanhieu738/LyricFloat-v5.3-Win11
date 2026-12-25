@@ -1,0 +1,38 @@
+{
+  "id": "doge_shades",
+  "name": "Doge Kính Râm",
+  "subtitle": "Doge Vibe • 28×28 px",
+  "author": "LyricFloat Meme Pack",
+  "tags": [
+    "meme",
+    "doge",
+    "shiba"
+  ],
+  "description": "Chó Shiba Doge đeo kính râm pixel lấp lánh, nhún vai gõ nhịp cực ngầu.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 9,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDE68A",
+    "active_text": "#0F172A",
+    "active_bg": "#F59E0B",
+    "shadow": "#271506",
+    "card_bg": "#1C1917",
+    "accent": "#FBBF24"
+  }
+}

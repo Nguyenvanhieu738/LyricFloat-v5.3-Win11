@@ -1,0 +1,38 @@
+{
+  "id": "neko_beat",
+  "name": "Mèo Nhịp",
+  "subtitle": "NekoBeat • 24×24 px",
+  "author": "LyricFloat Original",
+  "tags": [
+    "mèo",
+    "DJ",
+    "chill"
+  ],
+  "description": "Mèo tam thể đeo tai nghe DJ cyan, lắc lư trái phải kèm nốt nhạc nổi.",
+  "frame_width": 24,
+  "frame_height": 24,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 8,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDBA74",
+    "active_text": "#0F172A",
+    "active_bg": "#22D3EE",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#22D3EE"
+  }
+}

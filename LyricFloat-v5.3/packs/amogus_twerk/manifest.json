@@ -1,0 +1,38 @@
+{
+  "id": "amogus_twerk",
+  "name": "Among Us Nhảy",
+  "subtitle": "Sus Groove • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "among us",
+    "sus"
+  ],
+  "description": "Phi hành gia đỏ kính xanh nhún nhảy lắc lư đầy khả nghi trên mép lời nhạc.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FCA5A5",
+    "active_text": "#FFFFFF",
+    "active_bg": "#DC2626",
+    "shadow": "#0F172A",
+    "card_bg": "#18181B",
+    "accent": "#38BDF8"
+  }
+}

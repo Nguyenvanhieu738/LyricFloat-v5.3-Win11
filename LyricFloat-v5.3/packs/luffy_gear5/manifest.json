@@ -1,0 +1,38 @@
+{
+  "id": "luffy_gear5",
+  "name": "Luffy Gear 5",
+  "subtitle": "Sun God Nika • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "luffy",
+    "onepiece"
+  ],
+  "description": "Luffy Gear 5 tóc mây trắng cười sảng khoái nhảy tưng bừng theo nhịp trống tự do.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#E2E8F0",
+    "active_text": "#FFFFFF",
+    "active_bg": "#9333EA",
+    "shadow": "#1E1B4B",
+    "card_bg": "#1E1B4B",
+    "accent": "#FACC15"
+  }
+}

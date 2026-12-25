@@ -1,0 +1,38 @@
+{
+  "id": "cat_vibing",
+  "name": "Mèo Gật Đầu",
+  "subtitle": "Cat Vibing • 28×28 px",
+  "author": "LyricFloat Meme Pack",
+  "tags": [
+    "meme",
+    "mèo",
+    "vibing"
+  ],
+  "description": "Chú mèo trắng gật đầu lắc lư cực chill theo mọi giai điệu, kèm nốt nhạc nổi.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 3,
+  "fps_dance": 9,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#CBD5E1",
+    "active_text": "#0F172A",
+    "active_bg": "#22D3EE",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#22D3EE"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ten_nhan_vat_khong_dau",
+  "name": "Tên hiển thị",
+  "subtitle": "Custom • 24×24 px",
+  "author": "Tên của bạn",
+  "tags": [
+    "anime",
+    "pixel"
+  ],
+  "description": "Mô tả ngắn về nhân vật.",
+  "frame_width": 24,
+  "frame_height": 24,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 8,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FF5252",
+    "active_text": "#FFFFFF",
+    "active_bg": "#16A34A",
+    "shadow": "#05070B",
+    "card_bg": "#0F172A",
+    "accent": "#4ADE80"
+  }
+}

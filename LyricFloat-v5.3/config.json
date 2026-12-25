@@ -1,0 +1,29 @@
+{
+  "schema": 5,
+  "x": 1464,
+  "y": 762,
+  "width": 386,
+  "height": 314,
+  "auto_height": true,
+  "player_filter": "auto",
+  "lyric_source": "auto",
+  "alpha": 0.9,
+  "mode": "karaoke",
+  "theme": "light",
+  "color_source": "pack",
+  "active_style": "text",
+  "text_3d": "extrude_soft",
+  "line_anim": "typewriter",
+  "word_anim": "karaoke_fill",
+  "mascot_enabled": true,
+  "mascot_pack": "chika_dance",
+  "random_mascot_on_track": true,
+  "mascot_scale": 0,
+  "mascot_anchor": "pill_left",
+  "font_size": 12,
+  "font_family": "Segoe UI",
+  "lines_count": 5,
+  "track_offsets": {
+    "c0272bbe2ba40d56": 0.5
+  }
+}

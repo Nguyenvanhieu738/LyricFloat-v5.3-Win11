@@ -1,0 +1,38 @@
+{
+  "id": "naruto_run",
+  "name": "Naruto Chạy",
+  "subtitle": "Ninja Sprint • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "naruto",
+    "ninja"
+  ],
+  "description": "Naruto dáng chạy ninja hai tay ra sau kinh điển kèm quả cầu Rasengan xoay xanh.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 11,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDBA74",
+    "active_text": "#FFFFFF",
+    "active_bg": "#EA580C",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#38BDF8"
+  }
+}

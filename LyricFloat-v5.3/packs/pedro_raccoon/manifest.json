@@ -1,0 +1,38 @@
+{
+  "id": "pedro_raccoon",
+  "name": "Pedro Xoay",
+  "subtitle": "Pedro Raccoon • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "pedro",
+    "gấu mèo"
+  ],
+  "description": "Chú gấu mèo Pedro Pedro Pedro xoay vòng vẫy tay không ngừng nghỉ.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 11,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#CBD5E1",
+    "active_text": "#0F172A",
+    "active_bg": "#38BDF8",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#38BDF8"
+  }
+}

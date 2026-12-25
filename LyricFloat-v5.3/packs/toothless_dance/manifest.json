@@ -1,0 +1,38 @@
+{
+  "id": "toothless_dance",
+  "name": "Răng Sún Nhảy",
+  "subtitle": "Toothless Meme • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "răng sún",
+    "rồng"
+  ],
+  "description": "Chú rồng đen mắt xanh vỗ cánh lắc lư huyền thoại kèm đuôi đỏ và nốt nhạc bay.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#86EFAC",
+    "active_text": "#052E16",
+    "active_bg": "#4ADE80",
+    "shadow": "#09090B",
+    "card_bg": "#18181B",
+    "accent": "#4ADE80"
+  }
+}

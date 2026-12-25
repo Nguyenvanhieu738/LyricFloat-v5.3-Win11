@@ -1,0 +1,38 @@
+{
+  "id": "capybara_chill",
+  "name": "Capybara Quýt",
+  "subtitle": "Ok I Pull Up • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "capybara",
+    "chill"
+  ],
+  "description": "Bộ trưởng ngoại giao Capybara đội quả quýt trên đầu nhún nhảy siêu điềm tĩnh.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 3,
+  "fps_dance": 7,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDBA74",
+    "active_text": "#FFFFFF",
+    "active_bg": "#EA580C",
+    "shadow": "#291506",
+    "card_bg": "#1C1917",
+    "accent": "#FB923C"
+  }
+}

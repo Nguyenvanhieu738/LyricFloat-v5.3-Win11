@@ -1,0 +1,38 @@
+{
+  "id": "spark_bun",
+  "name": "Thỏ Tia Sét",
+  "subtitle": "SparkBun • 24×24 px",
+  "author": "LyricFloat Original",
+  "tags": [
+    "thỏ",
+    "vàng",
+    "năng động"
+  ],
+  "description": "Chú thỏ vàng khăn quàng xanh và đuôi bông trắng, bật tia sáng mỗi khi đổi câu.",
+  "frame_width": 24,
+  "frame_height": 24,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 9,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDE68A",
+    "active_text": "#1C1917",
+    "active_bg": "#FACC15",
+    "shadow": "#1C1917",
+    "card_bg": "#1C1917",
+    "accent": "#FACC15"
+  }
+}

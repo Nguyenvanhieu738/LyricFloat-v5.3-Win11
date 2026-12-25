@@ -1,0 +1,8 @@
+Thư mục chứa file .lrc nội bộ (ưu tiên cao nhất, chạy hoàn toàn offline).
+
+Cách dùng cho nhạc cá nhân / nhạc tự làm / file MP3/FLAC trên máy:
+1. Đặt file .lrc vào thư mục này với tên trùng tên bài hát:
+   - Ví dụ: Ten Bai Hat.lrc
+   - Hoặc:  Ca Si - Ten Bai Hat.lrc
+2. Mở file nhạc bằng Windows Media Player, VLC, PotPlayer, foobar2000, MusicBee...
+3. LyricFloat sẽ tự khớp và chạy lời mà không cần mạng!

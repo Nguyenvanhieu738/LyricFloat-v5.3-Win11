@@ -1,0 +1,38 @@
+{
+  "id": "nyan_cat",
+  "name": "Nyan Cat",
+  "subtitle": "Mèo Cầu Vồng • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "nyan",
+    "cầu vồng"
+  ],
+  "description": "Mèo Pop-Tart hồng bay lượn kèm vệt cầu vồng uốn sóng bất hủ.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 11,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#F9A8D4",
+    "active_text": "#FFFFFF",
+    "active_bg": "#EC4899",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#38BDF8"
+  }
+}

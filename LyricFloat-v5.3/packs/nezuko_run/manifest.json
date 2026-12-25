@@ -1,0 +1,38 @@
+{
+  "id": "nezuko_run",
+  "name": "Nezuko Chạy",
+  "subtitle": "Smol Nezuko • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "nezuko",
+    "chibi"
+  ],
+  "description": "Nezuko chibi ngậm ống tre dang rộng hai tay chạy lạch bạch cực dễ thương.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FBCFE8",
+    "active_text": "#FFFFFF",
+    "active_bg": "#EC4899",
+    "shadow": "#0F0C18",
+    "card_bg": "#1F1228",
+    "accent": "#4ADE80"
+  }
+}

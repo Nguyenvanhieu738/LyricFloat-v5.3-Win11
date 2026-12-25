@@ -1,0 +1,38 @@
+{
+  "id": "bongo_cat",
+  "name": "Bongo Cat",
+  "subtitle": "Mèo Gõ Trống • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "bongo cat",
+    "nhạc"
+  ],
+  "description": "Mèo trắng gõ trống bongo hai tay liên thanh siêu khớp nhịp bài hát.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 12,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDE68A",
+    "active_text": "#0F172A",
+    "active_bg": "#38BDF8",
+    "shadow": "#0F172A",
+    "card_bg": "#0F172A",
+    "accent": "#FACC15"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kirby_groove",
+  "name": "Kirby Nhảy",
+  "subtitle": "Puffball Groove • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "kirby",
+    "cute"
+  ],
+  "description": "Quả cầu hồng giày đỏ vẫy tay bật nhảy rải sao lấp lánh siêu đáng yêu.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 9,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FBCFE8",
+    "active_text": "#FFFFFF",
+    "active_bg": "#EC4899",
+    "shadow": "#4C0519",
+    "card_bg": "#1F1228",
+    "accent": "#F472B6"
+  }
+}

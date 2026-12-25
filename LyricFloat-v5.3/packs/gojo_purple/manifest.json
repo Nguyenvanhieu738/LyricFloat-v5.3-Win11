@@ -1,0 +1,38 @@
+{
+  "id": "gojo_purple",
+  "name": "Gojo Satoru",
+  "subtitle": "Hollow Purple • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "gojo",
+    "jjk"
+  ],
+  "description": "Thầy Gojo vén bịt mắt khoe Lục Nhãn xanh và tụ cầu Tử Thức (Hollow Purple) theo nhịp nhạc.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 3,
+  "fps_dance": 8,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#7DD3FC",
+    "active_text": "#FFFFFF",
+    "active_bg": "#9333EA",
+    "shadow": "#09090B",
+    "card_bg": "#0F172A",
+    "accent": "#C084FC"
+  }
+}

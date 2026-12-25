@@ -1,0 +1,38 @@
+{
+  "id": "2phut_hon",
+  "name": "2 Phút Hơn",
+  "subtitle": "Meme Sway • 28×28 px",
+  "author": "LyricFloat Meme Pack",
+  "tags": [
+    "meme",
+    "2 phút hơn",
+    "anime"
+  ],
+  "description": "Điệu nhảy lắc hông huyền thoại 2 Phút Hơn với tóc hồng, sừng đỏ và tim bay theo nhịp.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 8
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#F9A8D4",
+    "active_text": "#FFFFFF",
+    "active_bg": "#E11D48",
+    "shadow": "#1F1228",
+    "card_bg": "#1F1228",
+    "accent": "#FB7185"
+  }
+}

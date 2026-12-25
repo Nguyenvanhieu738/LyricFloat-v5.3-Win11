@@ -1,0 +1,38 @@
+{
+  "id": "star_mage",
+  "name": "Phù Thủy Chibi",
+  "subtitle": "StarMage • 24×24 px",
+  "author": "LyricFloat Original",
+  "tags": [
+    "chibi",
+    "anime",
+    "phép"
+  ],
+  "description": "Chibi anime đội mũ phù thủy sao vàng, vung đũa phép bắn tia sáng theo nhạc.",
+  "frame_width": 24,
+  "frame_height": 24,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 8,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#C4B5FD",
+    "active_text": "#FFFFFF",
+    "active_bg": "#6366F1",
+    "shadow": "#0F172A",
+    "card_bg": "#1E1B4B",
+    "accent": "#FACC15"
+  }
+}

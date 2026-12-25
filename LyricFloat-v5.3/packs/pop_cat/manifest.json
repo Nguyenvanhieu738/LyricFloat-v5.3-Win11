@@ -1,0 +1,38 @@
+{
+  "id": "pop_cat",
+  "name": "Pop Cat",
+  "subtitle": "Bụp Mồm • 28×28 px",
+  "author": "LyricFloat Mega Meme",
+  "tags": [
+    "meme",
+    "pop cat",
+    "mèo"
+  ],
+  "description": "Mèo Pop Cat đóng mở miệng bụp bụp theo từng nhịp trống cực hài.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 3,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDA4AF",
+    "active_text": "#FFFFFF",
+    "active_bg": "#E11D48",
+    "shadow": "#1C1917",
+    "card_bg": "#1C1917",
+    "accent": "#FB7185"
+  }
+}

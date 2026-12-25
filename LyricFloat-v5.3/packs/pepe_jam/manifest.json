@@ -1,0 +1,38 @@
+{
+  "id": "pepe_jam",
+  "name": "Ếch Quẩy",
+  "subtitle": "PepeJAM • 28×28 px",
+  "author": "LyricFloat Meme Pack",
+  "tags": [
+    "meme",
+    "pepe",
+    "quẩy"
+  ],
+  "description": "Meme PepeJAM nhún đầu đeo kính râm cực sung, hợp cả nhạc EDM lẫn chill.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 10,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FF5252",
+    "active_text": "#FFFFFF",
+    "active_bg": "#16A34A",
+    "shadow": "#052E16",
+    "card_bg": "#052E16",
+    "accent": "#4ADE80"
+  }
+}

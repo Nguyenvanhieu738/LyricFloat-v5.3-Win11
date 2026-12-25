@@ -1,0 +1,38 @@
+{
+  "id": "goku_ssj",
+  "name": "Goku Super Saiyan",
+  "subtitle": "Kamehameha • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "goku",
+    "dragonball"
+  ],
+  "description": "Goku hóa tóc vàng Super Saiyan bùng hào quang và tung chưởng Kamehameha xanh rực.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 9,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FDE68A",
+    "active_text": "#0F172A",
+    "active_bg": "#FACC15",
+    "shadow": "#18181B",
+    "card_bg": "#18181B",
+    "accent": "#38BDF8"
+  }
+}

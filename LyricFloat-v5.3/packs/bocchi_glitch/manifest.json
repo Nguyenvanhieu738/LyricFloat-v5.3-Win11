@@ -1,0 +1,38 @@
+{
+  "id": "bocchi_glitch",
+  "name": "Bocchi Glitch",
+  "subtitle": "Bocchi Meltdown • 28×28 px",
+  "author": "LyricFloat Anime Pack",
+  "tags": [
+    "anime",
+    "bocchi",
+    "meme"
+  ],
+  "description": "Bocchi-chan hoảng loạn hóa khối pixel glitch rồi tan chảy thành vũng hồng huyền thoại.",
+  "frame_width": 28,
+  "frame_height": 28,
+  "scale": 2,
+  "fps_idle": 4,
+  "fps_dance": 9,
+  "anchor": "pill_top",
+  "y_offset": 2,
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "count": 4
+    },
+    "dance": {
+      "file": "dance.png",
+      "count": 6
+    }
+  },
+  "preview": "preview.png",
+  "palette": {
+    "inactive": "#FBCFE8",
+    "active_text": "#FFFFFF",
+    "active_bg": "#DB2777",
+    "shadow": "#1E1B4B",
+    "card_bg": "#1E1B4B",
+    "accent": "#FACC15"
+  }
+}
